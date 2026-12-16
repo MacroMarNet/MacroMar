@@ -34,10 +34,14 @@ website:
             file: Workshops.qmd
       - text: "Grants"
         menu: 
-          - text: "Grants overview"
+          - text: "Grants Overview"
             file: Funding.qmd
           - text: "Sequencing grants"
             file: SequencingGrants.qmd
+      - text: "Award Conditions"
+        menu: 
+          - text: "SequencingAwards"
+            file: SequencingAwards.qmd
 
 
 format:

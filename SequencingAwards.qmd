@@ -6,23 +6,52 @@ format: html
 ## Conditions of Award
 
 -   Award funds will be paid directly to the sequencing facility
--   When disseminating results, please use the following acknowledgement statement: "This project is part of the MacroMar Project, which is funded by the Moore Foundation. Sequencing was completed at the Bauer Core Facility at Harvard University."
+-   **When disseminating results, please use the following acknowledgement statement: "This project is part of the MacroMar Project, which is funded by the Moore Foundation. Sequencing was completed at the Bauer Core Facility at Harvard University."**
 -   Awardees are expected to run the resulting .fastq files through the MacroMar Workflow on MarineOmics to produce a .vcf file and contribute that dataset to the MacroMar project
 
 ## MacroMar Projects at the Bauer Core Facility
 
-### Obtain a Quote
-
-1.  After receiving the award from MacroMar, we will share your cost estimate with Harvard Bauer Core, who will provide you with two quotes:
-    1.  **PI quote:** A quote for the PI portion (if costs exceed \$5200) that you can use to get a purchase order (PO) from your institution.
-    2.  **MacroMar quote:** A quote for the MacroMar portion.
-
-### Obtain a PO and upload it to the system
+### Obtain an account in the system
 
 1.  **Create an account using the following link:** <https://bauercore.fas.harvard.edu/harvard-bauer-core-lockbox-lims>
+
     1.  Unless one of the other options makes sense, select: "**Bauer Core Lockbox LIMS External User"**
-2.  **If your project has the PI covering some costs, obtain a PO from your institution for your amount.**
-    1.  **PO Generation Instructions**
+
+2.  Select "NGS: Short Read and QC Ordering"
+
+    ![](img/HBC-0-NGS.png){width="600"}
+
+3.  Enter your number of samples and starting material (extracted DNA). If you are requesting library preps, select "Library Prep and Sequencing", "Watchmaker DNA w/ Fragmentation", and "Intact DNA". Typically you would only request without fragmentation if the DNA is already degraded.
+
+    If you have prepared the libraries and are only requesting sequencing, select "QC Only".
+
+    For paired read length, enter 150.
+
+    ![](img/HBC-1-Samples.png){width="600"}
+
+4.  Select "Coverage per sample", enter the Genome Size (GB), and for "Total Coverage" enter 15 (red arrows).
+
+    Select either NovaSeq 25B or NovaSeq 5B, whichever came out to be more cost effective in your spreadsheet (blue arrows).
+
+    ![](img/HBC-2-Seq.png){width="600"}
+
+5.  In the next step you will review the quote. Make sure the quote has the correct number of samples and lanes that was calculated in your spreadsheet. In "Notes" enter "MacroMar - see attached spreadsheet for cost breakdown". SHOULD WE ADD OTHER CONTACTS HERE?
+
+    ![](img/HBC-2b-Notes.png){width="600"}
+
+6.  The system will prompt you to download the submission template and upload information about your samples. You can do that now, or do it after the following steps.
+
+7.  Next go to the "Submissions" and locate your submission. Click on your Submission ID.
+
+    ![](img/HBC-3-Submissions.png){width="600"}
+
+8.  In the Submission under "Files", upload the [cost estimate spreadsheet ](https://docs.google.com/spreadsheets/d/1BoiTFLBvfKXDYB4ximpOcYBElr2c3AU3)that was approved for funding by MacroMar. The spreadsheet should have a breakdown of what MacroMar was paying and what the PI will cover.
+
+    ![](img/HBC-4-AddFiles.png)
+
+9.  **If your project has the PI covering some costs, Harvard Bauer Core will then split this submission into two "orders" which will get charged to each funding source according to how it is split in the worksheet.** Email illumina_submission-list\@lists.fas.harvard.edu with the submission ID to make this request.
+
+    1.  **Obtain a PO from your institution for your amount and also upload that under "Files" in the Submission System. PO Generation Instructions:**
         1.  Note: Failure to add the PDF of a valid PO will cause delays to your services
         2.  The PO must be in PDF format and include the company's logo, company name, and all relevant PO details
         3.  Vendor name and address:
@@ -32,24 +61,21 @@ format: html
                 ***Boston, MA 02212-4999 USA***
             2.  There are multiple Harvard University vendor accounts, make sure to select the correct one listed above
         4.  Screenshots or other documents are not accepted in place of a PDF
-        5.  A valid PO must be uploaded to the system before any work can begin at our facilities.
-        6.  The core is not responsible for any delays due to billing issues and will not begin work until they are resolved
-        7.  Make sure to add "MacroMar Project" on the PO in a "notes" section. If there are any other people you want copied, add that in the notes section above the estimate page during your initial request.
-    2.  **Create a single PDF with:**
-        1.  **the PI PO**
-        2.  **the MacroMar quote from the first step**
-        3.  **a copy of the spreadsheet estimate turned in with your award.**
-    3.  **You will upload the PDF from step 2 to the system in the next step.**
+        5.  A valid PO must be uploaded to the system before any work can begin.
+        6.  The core is not responsible for any delays due to billing issues and will not begin work until they are resolved.
+        7.  Make sure to add "MacroMar Project" on the PO in a "notes" section.
+
+10. A complete submission will have the following documents in the "Files" Section: (1) the submission template with information about your samples, (2) the [cost estimate spreadsheet ](https://docs.google.com/spreadsheets/d/1BoiTFLBvfKXDYB4ximpOcYBElr2c3AU3)that was approved for funding by MacroMar, (3) the order for MacroMar, and (4) the order for the PI-covered costs.
 
 ### Prepare your samples
 
 1.  **Array samples in full column format in a 96-well PCR plate (semi or full skirted) w/ a foil seal**
     1.  Recommended foil plate sealers are VWR #89049-034. If you would like us to mail you some sealers, email k.lotterhos\@northeastern.edu
-    2.  We recommend that you randomize your samples within and across plates, or at least avoid . This will help to reduce batch effects.
+    2.  We recommend that you randomize your samples within and across plates, or at least avoid putting samples from the same population in the same column. This will help to reduce batch effects.
 2.  **See the following links for additional requirements**
     1.  **Submission Details:** <https://bauercore.fas.harvard.edu/submitting-samples-illumina-sequencing>
     2.  **DNA Prep Details** <https://bauercore.fas.harvard.edu/starting-material-dna> 1. Harvard will normalize the DNA concentrations before library prep, so you do not have to normalize your samples before you send them. But please follow the prep details and make sure your DNA concentrations are not too high or too low.
-3.  **Submit your submission request once you have the PO and sample details** <https://harb.my.site.com/hbc/s/>
+3.  **Submit your submission request once you have the samples ready to send**
 4.  **Once your submission has been “Reviewed” in the system, you can send samples to the core**
 
 ### Send your samples
@@ -65,10 +91,5 @@ format: html
 3.  **After sequencing is completed, you will receive data through the LIMS** 1. You are responsible for downloading your data and storing it. If you need assistance or a data storage/processing solution, please contact k.lotterhos\@northeastern.edu 2. An email with a copy will be sent to the MacroMar PI (Lotterhos) 3. If there are any other people you want copied, add that in the notes section above the estimate page during your initial request.
 4.  **Data Analysis Includes:**  <https://bauercore.fas.harvard.edu/ngs-data-analysis>
 5.  Note that for international submission, export of data will go through an export control process which requires the PI Name, Institution Name, and confirmation that this is a Research Based Project
-
-### Acknowledgements in publications and presentations
-
-1.  Acknowledge the "MacroMar Project" and funding from the "Moore Foundation"
-2.  **Acknowledge the** "**The Bauer Core Facility at Harvard University**."
 
 ### Send general inquiries to: [illumina_submission-list\@lists.fas.harvard.edu](mailto:illumina_submission-list@lists.fas.harvard.edu)
