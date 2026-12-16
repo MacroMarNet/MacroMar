@@ -65,7 +65,7 @@ format: html
         6.  The core is not responsible for any delays due to billing issues and will not begin work until they are resolved.
         7.  Make sure to add "MacroMar Project" on the PO in a "notes" section.
 
-10. A complete submission will have the following documents in the "Files" Section: (1) the submission template with information about your samples, (2) the [cost estimate spreadsheet ](https://docs.google.com/spreadsheets/d/1BoiTFLBvfKXDYB4ximpOcYBElr2c3AU3)that was approved for funding by MacroMar, (3) the order for MacroMar, and (4) the order for the PI-covered costs.
+10. A complete submission will have the following documents in the "Files" Section: (1) the [cost estimate spreadsheet ](https://docs.google.com/spreadsheets/d/1BoiTFLBvfKXDYB4ximpOcYBElr2c3AU3)that was approved for funding by MacroMar, (2) the order for MacroMar, and (3) the order for the PI-covered costs. In addition it will have the Sample Import Template uploaded to the "Import Samples" link that is specific to your submission ("Edit" your submission to get to this page again).
 
 ### Prepare your samples
 
