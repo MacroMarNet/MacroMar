@@ -6,6 +6,8 @@ format: html
 ## Conditions of Award
 
 -   Award funds will be paid directly to the sequencing facility
+-   Samples must be submitted within 3 months of receiving the award, or the funding for the award will be redesignated
+-   Awards to groups that lack a public reference genome must commit to making a draft genome public within 1 year or sharing the genome draft with MacroMar
 -   **When disseminating results, please use the following acknowledgement statement: "This project is part of the MacroMar Project, which is funded by the Moore Foundation. Sequencing was completed at the Bauer Core Facility at Harvard University."**
 -   Awardees are expected to run the resulting .fastq files through the MacroMar Workflow on MarineOmics to produce a .vcf file and contribute that dataset to the MacroMar project
 

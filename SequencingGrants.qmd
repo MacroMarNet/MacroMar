@@ -47,6 +47,8 @@ Applications will be scored according to the following rubric:
 -   Taxonomic/Phylogenetic representation (highest score for phyla underrepresented in MacroMar or RepAdapt)
 -   Ability to match funds or statement of financial need
 
+We will not fund applications that lack geographic coordinates, that request sequencing for only a single population (except for rare or endangered species or unless that is the only existing population), and for species without a reference genome. We will consider funding projects without a public reference genome, provided that information about the state of the reference and when it will be made public is included in the application.
+
 ## Submission instructions (if you are awarded)
 
 Instructions for submitting your samples may be found in the [Sequencing Awards](SequencingAwards.qmd) page.
