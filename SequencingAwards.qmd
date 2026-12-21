@@ -37,7 +37,7 @@ format: html
 
     ![](img/HBC-2-Seq.png){width="600"}
 
-5.  In the next step you will review the quote. Make sure the quote has the correct number of samples and lanes that was calculated in your spreadsheet. In "Notes" enter "MacroMar - see attached spreadsheet for cost breakdown".
+5.  In the next step you will review the quote. Make sure the quote has the correct number of samples and lanes that was calculated in your spreadsheet (if there is a calculation error in the system, you can submit the form and request them to fix it in the chat in Step 8). In "Notes" enter "MacroMar - see attached spreadsheet for cost breakdown".
 
     ![](img/HBC-2b-Notes.png){width="600"}
 
